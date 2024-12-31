@@ -103,7 +103,7 @@ The GUI includes the following components:
 
 - **File Selection**: Browse and select the Python file (`.py` or `.pyc`) you wish to package.
 - **Options**:
-  - **Embed Full Python Runtime**: Includes the full Python environment and all installed `pip` packages in the build.
+  - **Auto embed full python runtime**: Includes the full Python environment and all installed `pip` packages in the build.
   - **Disable Console Window**: Hides the console window when running the application (useful for GUI applications).
   - **Create a One-File Bundled Executable**: Packages everything into a single executable file.
 - **Additional Modules**: Specify any additional modules (comma-separated) that need to be included.
@@ -157,7 +157,7 @@ The **Python App Bundle Shield** provides the following main functionalities:
 
 1. **Select Your File**: As above.
 
-2. **Enable "Embed Full Python Runtime"**: Check the option.
+2. **Enable "Auto embed full python runtime"**: Check the option.
 
 3. **Optional**: Specify any additional modules in the "Additional Modules" field.
 
@@ -169,7 +169,7 @@ The **Python App Bundle Shield** provides the following main functionalities:
 
 2. **Select Your File**: Choose the cloud-protected `.py` file.
 
-3. **Enable "Embed Full Python Runtime"**: Check the option.
+3. **Enable "Auto embed full python runtime"**: Check the option.
 
 4. **Click "Start"**: The script will create an executable optimized for cloud-protected scripts.
 
