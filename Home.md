@@ -20,9 +20,9 @@ The **Python App Bundle Shield Script** is a powerful, user-friendly tool design
 - **Seamless Application Updates**: Update your applications without requiring end-users to reinstall them when using **Alpha Beta Network** cloud platform protection tools.
 - **Usage Restrictions**: Implement restrictions on each instance of your application, such as expiration dates, hardware-bound licensing, usage frequency limits, and more.
 - **Cross-Platform Compatibility**: Create applications that work on Windows, macOS, Linux/Unix, and other operating systems where Python 3.6+ is installed.
-- **Ease of Use**: Package applications with just a few clicks using a simple graphical interface, without the need for complex configurations.
+- **Ease of Use**: Package applications with just a few clicks using a simple graphical interface or automate the process with command-line arguments, without the need for complex configurations.
 
-By combining the **Python App Bundle Shield Script** with other tools from the **Alpha Beta Network**, developers can achieve the widest and most flexible possibilities for **secure code sharing** and **source code protection**.
+By combining the **Python App Bundle Shield Script** with other tools from the **Alpha Beta Network**, developers can achieve the widest and most flexible possibilities for **secure code sharing**, **source code protection**, and **secure distribution** of their applications.
 
 ---
 
@@ -31,41 +31,24 @@ By combining the **Python App Bundle Shield Script** with other tools from the *
 - **Unique Code Analysis Technology**: Automatically analyzes and collects data about imported modules and dependencies, allowing the use of obfuscated `.py` code and compiled `.pyc` files from Python version 3.6 onwards.
 - **Automatic Embedding of Python Environment**: Embeds your complete configured Python environment with all imported modules and packages installed via `pip` into the application build.
 - **Additional Protection Layers**: Implements code obfuscation and encryption of created executable files for enhanced security.
-- **Seamless Updating of Applications**: Allows updating of created applications without the need to reinstall them when using Alpha Beta Network cloud protection tools.
-- **Usage Restrictions**: Enables implementation of restrictions on the use of each instance of your program when using scripts protected by Alpha Beta Network tools.
-- **Support for Cloud-Protected Scripts**: Provides extensive capabilities to use Python scripts protected by the Alpha Beta Network cloud platform.
-- **Ease of Use**: Features a simple, user-friendly graphical interface that requires no complex configurations.
+- **Seamless Updating of Applications**: Allows updating of created applications (fixing bugs, adding functionality) without the need to reinstall them when using Alpha Beta Network cloud protection tools like the [Secure Python Code Manager Script](https://github.com/alphabetanetcom/secure-python-code-manager).
+- **Usage Restrictions**: Enables implementation of restrictions on the use of each instance of your program (by expiration date, allowed user hardware, usage frequency, and more) when using scripts protected by Alpha Beta Network tools such as the [Python Obfuscator Online](https://obfuscator.alphabetanet.com/) and [Secure Python Code Manager Script](https://github.com/alphabetanetcom/secure-python-code-manager), as well as local protection tools that do not require internet access like the [Local Python Code Protector Script](https://github.com/alphabetanetcom/local-python-code-protector) and [Python Binary Optimization Compiler](https://github.com/alphabetanetcom/python-binary-optimization-compiler).
+- **Support for Cloud-Protected Scripts**: Provides extensive capabilities to use Python scripts protected by the Alpha Beta Network cloud platform, facilitating secure code sharing and source code protection.
+- **Ease of Use**: Features a simple, user-friendly graphical interface and command-line support that requires no complex configurations, allowing you to create secure standalone applications with minimal effort.
 
 ---
 
-## How It Works
+## Main Functions of the Script
 
-1. **Packaging Python Source Files**:
+- **Packaging Python Scripts into Executables**: Converts Python source files (`.py`) and compiled files (`.pyc`) into standalone executables, making them runnable on systems without requiring Python installation. This can be done via a user-friendly graphical interface or through command-line arguments for automation and scripting capabilities.
 
-   - Packages Python source files (`.py`) into standalone executables.
-   - Automatically analyzes code to detect imported modules and dependencies.
-   - Applies multi-level code obfuscation and encryption.
-   - Includes necessary modules and packages in the build.
-   - **Example**: Packaging a simple Python script into an executable for distribution.
+- **Command-Line Interface Support**: Provides flexible command-line arguments for advanced users who prefer automation or need to integrate the packaging process into scripts and build processes.
 
-2. **Packaging Compiled Python Files**:
+- **Embedding Full Python Runtime**: Optionally embeds the entire Python runtime environment and all necessary dependencies into the executable, ensuring functionality even on systems without Python installed.
 
-   - Supports packaging compiled Python files (`.pyc`), including those from Python version 3.6 onwards without available decompilers.
-   - Determines the Python version used to compile the `.pyc` file.
-   - Converts the `.pyc` file back to a safe code representation and re-protects it.
-   - **Example**: Distributing a compiled Python module without exposing the source code.
+- **Code Obfuscation and Encryption**: Applies multi-level protection with dynamic encryption and obfuscation techniques to enhance Python code security.
 
-3. **Embedding the Full Python Runtime**:
-
-   - Optionally embeds the entire Python runtime environment and all necessary dependencies into the executable.
-   - Ensures functionality even on systems without Python installed.
-   - **Example**: Creating a self-contained application that runs on any system, regardless of whether Python is installed.
-
-4. **Additional Protection Layers**:
-
-   - Implements code obfuscation and encryption of created executable files for enhanced security.
-   - Supports usage restrictions when used in conjunction with Alpha Beta Network protection tools.
-   - **Example**: Enforcing license restrictions and protecting intellectual property in distributed applications.
+- **Integration with Cloud Protection Tools**: Facilitates the use of scripts protected by Alpha Beta Network cloud platform tools, enabling seamless updates and implementation of usage restrictions.
 
 ---
 
@@ -89,14 +72,14 @@ cd python-app-bundle-shield
 
 The script requires the following Python packages:
 
-- **requests**
-- **psutil**
-- **cryptography**
-- **decompyle3**
-- **xdis**
-- **astor**
-- **pyinstaller**
-- **tkinter** (usually included with Python)
+- `requests`
+- `psutil`
+- `cryptography`
+- `decompyle3`
+- `xdis`
+- `astor`
+- `pyinstaller`
+- `tkinter` (usually included with Python)
 
 Install them using `pip`:
 
@@ -104,24 +87,19 @@ Install them using `pip`:
 pip install requests psutil cryptography decompyle3 xdis astor pyinstaller
 ```
 
-> **Note**: For Windows users, `tkinter` may not be included by default. You may need to run the Python installer again and select the option to install `tkinter`.
+> **Note:** For Windows users, `tkinter` may not be included by default. You may need to run the Python installer again and select the option to install `tkinter`.
 
 Ensure that you are using the correct version of `pip` associated with your Python 3 installation. If you are using a virtual environment, activate it before installing the packages.
 
 ---
 
-## Usage
+## User Interface Overview
 
-The **Python App Bundle Shield** provides the following main functionalities:
+The **Python App Bundle Shield** features both a graphical user interface (GUI) and a command-line interface (CLI) to accommodate different user preferences.
 
-- **Packaging Python Scripts into Executables**: Converts Python source files (`.py`) and compiled files (`.pyc`) into standalone executables.
-- **Embedding Full Python Runtime**: Optionally embeds the entire Python runtime environment and all necessary dependencies into the executable.
-- **Code Obfuscation and Encryption**: Applies multi-level protection with dynamic encryption and obfuscation techniques.
-- **Integration with Cloud Protection Tools**: Facilitates the use of scripts protected by Alpha Beta Network cloud platform tools.
+### Graphical User Interface (GUI)
 
-### User Interface Overview
-
-The script features a graphical user interface (GUI) with the following components:
+The GUI includes the following components:
 
 - **File Selection**: Browse and select the Python file (`.py` or `.pyc`) you wish to package.
 - **Options**:
@@ -132,9 +110,38 @@ The script features a graphical user interface (GUI) with the following componen
 - **Progress Display**: Shows the progress of the packaging process.
 - **Messages**: Displays logs and messages during the process.
 
+### Command-Line Interface (CLI)
+
+The CLI offers the same functionality as the GUI but allows for automation and integration into scripts.
+
+- **Basic Usage**:
+
+  ```bash
+  python python_app_bundle_shield.py -f <path_to_file> [options]
+  ```
+
+- **Options**:
+
+  - `-f`, `--file`: **(Required)** Path to the Python source file (`.py`) or compiled file (`.pyc`).
+  - `-a`, `--autoembed`: Auto embed the full Python runtime and all installed `pip` packages.
+  - `-w`, `--windowed`: Disable the console window for the packaged application.
+  - `-o`, `--onefile`: Create a one-file bundled executable.
+  - `-m`, `--module`: Specify additional modules to include (comma-separated).
+
+---
+
+## Usage
+
+The **Python App Bundle Shield** provides the following main functionalities:
+
+- **Packaging Python Scripts into Executables**
+- **Embedding Full Python Runtime**
+- **Code Obfuscation and Encryption**
+- **Integration with Cloud Protection Tools**
+
 ### Basic Usage
 
-#### Packaging a Python Source File
+#### Packaging a Python Source File using the GUI
 
 1. **Launch the Script**:
 
@@ -146,7 +153,7 @@ The script features a graphical user interface (GUI) with the following componen
 
 3. **Click "Start"**: The script will package your file into an executable in the `dist` directory.
 
-#### Packaging with Full Python Runtime
+#### Packaging with Full Python Runtime using the GUI
 
 1. **Select Your File**: As above.
 
@@ -156,9 +163,9 @@ The script features a graphical user interface (GUI) with the following componen
 
 4. **Click "Start"**: The script will package your file into an executable, including the full Python runtime.
 
-#### Packaging with Cloud-Protected Scripts
+#### Packaging with Cloud-Protected Scripts using the GUI
 
-1. **Obtain Cloud-Protected Script**: Use the [Python Obfuscator Online](https://obfuscator.xn--mxac.net) or [Secure Python Code Manager Script](https://github.com/alphabetanetcom/secure-python-code-manager) to obtain your protected script.
+1. **Obtain Cloud-Protected Script**: Use the [Python Obfuscator Online](https://obfuscator.alphabetanet.com/) or [Secure Python Code Manager Script](https://github.com/alphabetanetcom/secure-python-code-manager) to obtain your protected script.
 
 2. **Select Your File**: Choose the cloud-protected `.py` file.
 
@@ -168,6 +175,75 @@ The script features a graphical user interface (GUI) with the following componen
 
 **Note**: If your application requires additional modules that are not automatically detected, you can specify them (comma-separated) in the **Additional Modules** field.
 
+### Command-Line Usage Examples
+
+The **Python App Bundle Shield** supports operation via command-line arguments, enabling automation and scripting capabilities.
+
+#### Basic Packaging of a Source File
+
+To package a Python source file into an executable using the command line:
+
+```bash
+python python_app_bundle_shield.py -f /path/to/your_script.py
+```
+
+This command will package `your_script.py` into an executable in the `dist` directory.
+
+#### Packaging with Full Python Runtime
+
+If your script uses additional modules or requires the full Python environment:
+
+```bash
+python python_app_bundle_shield.py -f /path/to/your_script.py -a
+```
+
+The `-a` or `--autoembed` flag instructs the script to embed the full Python runtime and all installed packages.
+
+#### Packaging a Compiled Python File
+
+To package a compiled Python file (`.pyc`):
+
+```bash
+python python_app_bundle_shield.py -f /path/to/your_compiled_script.pyc
+```
+
+The script will handle version detection and packaging appropriately.
+
+#### Packaging with Additional Options
+
+You can combine multiple options to customize the packaging process:
+
+- **Disable Console Window**:
+
+  ```bash
+  python python_app_bundle_shield.py -f /path/to/your_script.py -w
+  ```
+
+- **Create a One-File Executable**:
+
+  ```bash
+  python python_app_bundle_shield.py -f /path/to/your_script.py -o
+  ```
+
+- **Specify Additional Modules**:
+
+  ```bash
+  python python_app_bundle_shield.py -f /path/to/your_script.py -m module1,module2
+  ```
+
+#### Full Example with All Options
+
+```bash
+python python_app_bundle_shield.py -f /path/to/your_script.py -a -w -o -m requests,psutil
+```
+
+This command will:
+
+- Package `your_script.py` into a one-file executable.
+- Embed the full Python runtime (`-a`).
+- Disable the console window (`-w`).
+- Include the additional modules `requests` and `psutil` (`-m requests,psutil`).
+
 ---
 
 ## Additional Features
@@ -176,9 +252,12 @@ The script features a graphical user interface (GUI) with the following componen
 
 The **Python App Bundle Shield** is designed to work seamlessly with other **Alpha Beta Network** tools:
 
-- **[Python Obfuscator Online](https://obfuscator.xn--mxac.net)**: Use for advanced cloud-based code obfuscation and protection.
+- **[Python Obfuscator Online](https://obfuscator.alphabetanet.com/)**: Use for advanced cloud-based code obfuscation and protection.
+
 - **[Secure Python Code Manager Script](https://github.com/alphabetanetcom/secure-python-code-manager)**: Manage licenses, implement usage restrictions, and seamlessly update applications.
+
 - **[Local Python Code Protector Script](https://github.com/alphabetanetcom/local-python-code-protector)**: Apply local protection without requiring internet access.
+
 - **[Python Binary Optimization Compiler](https://github.com/alphabetanetcom/python-binary-optimization-compiler)**: Compile Python code into native machine code executables for performance optimization and code protection.
 
 By integrating these tools, you can enhance **secure code sharing**, enforce **source code protection**, and implement flexible licensing and usage restrictions.
@@ -190,41 +269,21 @@ By integrating these tools, you can enhance **secure code sharing**, enforce **s
 
 ---
 
-## Application Areas
-
-The **Python App Bundle Shield** can be effectively applied in the following areas:
-
-- **Commercial Distribution**: Safely distribute applications to clients or customers with advanced **Python code protection tools**.
-- **Collaborative Development**: Share applications securely with colleagues or team members without exposing the source code.
-- **Intellectual Property Protection**: Maintain control over your code to prevent unauthorized usage or copying.
-- **Educational Purposes**: Teach concepts of code protection and secure application distribution.
-- **Secure Code Sharing**: Implement **python code encryption** and **code obfuscation in Python** to securely share your applications.
-
----
-
-## Security and Best Practices
-
-By using the **Python App Bundle Shield**, you adhere to **Python code security best practices**, ensuring that your applications are better protected during distribution.
-
-**Recommendations**:
-
-- **Use Separate Environments**: When embedding the full Python runtime, use a separate environment configured specifically for your script to keep the build size compact.
-
-- **Test on Clean Systems**: Test your application's autonomy on a clean virtual machine or sandbox.
-
-- **Handle External Dependencies**: If your application uses external programs, include them in the `_internal` directory of the application build.
-
-- **Avoid Untrusted Scripts**: Do not use this tool to create applications based on Python scripts from unreliable or unknown sources.
-
-- **Follow Code Security Best Practices**: Combine this approach with other **Python code security best practices** to maximize protection.
-
----
-
 ## Recommendations and Best Practices
+
+- **Use Separate Environments**: When embedding the full Python runtime, it's recommended to use a separate environment configured specifically for your script to keep the build size compact.
+
+- **Test on Clean Systems**: Test your application's autonomy on a clean virtual machine or sandbox where only the operating system is installed.
+
+- **Handle External Dependencies**: If your script uses external programs, include them in the `_internal` directory of the application build.
+
+- **Avoid Untrusted Scripts**: Do not use this tool to create applications based on Python scripts from unreliable or unknown sources, as the code is automatically executed for analysis.
 
 - **Match Operating Systems**: Create standalone applications on the operating system where future use is planned and with the same architecture.
 
 - **Use Appropriate Python Version**: Use the tool in an environment with the Python version that is directly required for your script's operation.
+
+- **Leverage Command-Line Interface for Automation**: Utilize the command-line interface for integrating the packaging process into your build automation scripts or continuous integration pipelines.
 
 - **Leverage Alpha Beta Network Tools**: Combine this script with other **Alpha Beta Network** tools for multi-layered protection.
 
@@ -284,7 +343,7 @@ Stay connected to receive updates, provide feedback, and get early access to ext
 
 **Alpha Beta Network** offers additional tools for code protection and optimization:
 
-- **[Python Obfuscator Online](https://obfuscator.xn--mxac.net)**: An online tool for cloud-based Python code obfuscation and secure usage via the Alpha Beta Network cloud platform.
+- **[Python Obfuscator Online](https://obfuscator.alphabetanet.com/)**: An online tool for cloud-based Python code obfuscation and secure usage via the Alpha Beta Network cloud platform.
 
 - **[Secure Python Code Manager Script](https://github.com/alphabetanetcom/secure-python-code-manager)**: A command-line tool for securely sharing and protecting Python code using the Alpha Beta Network cloud platform.
 
@@ -314,7 +373,7 @@ The **Python App Bundle Shield** supports packaging applications for:
 - **macOS**
 - **Linux/Unix**
 
-**Notes**:
+**Notes:**
 
 - Create the executable on the target operating system for best compatibility.
 - For Windows, the executable will have a `.exe` extension.
